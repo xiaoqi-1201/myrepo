@@ -8,7 +8,7 @@ Name: mm
 Author: zjssasd
 Sponsor: zjssasd
 Icon: file:///Applications/rx6lmj70ou1m.app/AppIcon60x60@2x.png
-Filename: debians\1.0.0_rootful.deb
+Filename: 1.0.0_rootful.deb
 Size: 14613068
 md5: fce353371341d6d5d2ae07351edc35e7
 sha1: 74f05958f0fe12201168863ba148020d10d4b8b4
@@ -24,7 +24,7 @@ Name: mm
 Author: zjssasd
 Sponsor: zjssasd
 Icon: file:///Applications/rx6lmj70ou1m.app/AppIcon60x60@2x.png
-Filename: debians\1.0.0_roothide.deb
+Filename: 1.0.0_roothide.deb
 Size: 13947196
 md5: b24cb59483fd0ba9a24fcf908cac602c
 sha1: 311422d34b84c4dfebd15f07cb63c4e63daec53e
