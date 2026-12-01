@@ -1,0 +1,15 @@
+Origin: myrepo
+Label: My test repo
+Suite: stable
+Version: 1.0.0
+Codename: tangelo
+Architectures: iphoneos-arm
+Components: main
+Description: 
+md5:  db336396fd4316dee7f7af7b164b0660 1034 Packages
+ 7408aa3e674a3dda4dbf888cabf8d070 544 Packages.gz
+sha1:  9f817b2b722e8338666bddcefe4853071b881d49 1034 Packages
+ 589b08268fe7da91733fb59c8403c1ba85932047 544 Packages.gz
+sha256:  90ec57841f777c80970d071b23bdebfad89bfb96fcb98d1c167eb1adc47427b0 1034 Packages
+ 6e8d0f3611a04bbee66745096cae54ee5198d4c4707c64bc73f94f9e49c34832 544 Packages.gz
+
