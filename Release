@@ -3,7 +3,7 @@ Label: My test repo
 Suite: stable
 Version: 1.0.0
 Codename: tangelo
-Architectures: iphoneos-arm
+Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: 
 md5:  db336396fd4316dee7f7af7b164b0660 1034 Packages
